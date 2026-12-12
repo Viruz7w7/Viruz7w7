@@ -1,11 +1,12 @@
 <div align="center">
+<h1 align="center">Hola, soy Yoann Gonzales (<code>Viruz7w7</code>) 👋</h1>
 
-# Hola, soy Yoann Gonzales (`Viruz7w7`) 👋
+<img align="right" width="150" src="https://github.com/user-attachments/assets/2547331e-3034-43a6-9dd0-d2f3f7078d45" alt="Linux Tux 3D" />
 
 **Estudiante de Ingeniería de Software** | **Técnico en Ingeniería de Soporte de TI**
 
 Desarrollo aplicaciones web, móviles y soluciones embebidas con foco en código limpio, modelado de datos y metodologías estructuradas como *Spec-Driven Development*.
-
+<br clear="right"/>
 </div>
 
 
