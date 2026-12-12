@@ -48,13 +48,13 @@ Desarrollo aplicaciones web, móviles y soluciones embebidas con foco en código
 
 ### 📂 Proyectos Destacados
 <div align="center">
-<a>
+<a href="https://github.com/Viruz7w7/Pizzeria_Django">
   <img height="165" src="https://github-stats-extended.vercel.app/api/pin?username=Viruz7w7&repo=Viruz7w7%2FPizzeria_Django&show_owner=true&disable_animations=false&theme=dark" alt="GitHub Stats" />
 </a>
-<a>
+<a href="https://github.com/Viruz7w7/NeoautoProject">
   <img height="165" src="https://github-stats-extended.vercel.app/api/pin?username=Viruz7w7&repo=%2FNeoautoProject&show_owner=true&disable_animations=false&theme=dark" alt="GitHub Stats" />
 </a>
-<a>
+<a href="https://github.com/Viruz7w7/thunderRAR">
   <img height="165" src="https://github-stats-extended.vercel.app/api/pin?username=Viruz7w7&repo=thunderRAR&show_owner=true&disable_animations=false&theme=dark" alt="GitHub Stats" />
 </a>
 </div>
@@ -64,7 +64,7 @@ Desarrollo aplicaciones web, móviles y soluciones embebidas con foco en código
 ### 📊 Actividad en GitHub
 
 <div align="center">
-  <a href="https://github.com/Viruz7w7/Pizzeria_Django">
+  <a>
     <img height="165" src="https://github-stats-extended.vercel.app/api?username=Viruz7w7&rank_icon=github&custom_title=Estad%C3%ADsticas%20de%20GitHub&show_icons=true&include_all_commits=true&theme=dark" alt="GitHub Stats" />
   </a>
   <a>
